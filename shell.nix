@@ -1,8 +1,15 @@
-{ nixpkgs ? import <nixpkgs> {} }:
-
-with nixpkgs.pkgs;
+{ nixpkgs ? import <nixpkgs> {}, compiler ? "default" }:
 
 let
+
+  inherit (nixpkgs) pkgs;
+
+  haskellPackages = if compiler == "default"
+                       then pkgs.haskellPackages
+                       else pkgs.haskell.packages.${compiler};
+
   drv = haskellPackages.callPackage ./default.nix {};
+
 in
-  if lib.inNixShell then drv.env else drv
+
+  if pkgs.lib.inNixShell then drv.env else drv
