@@ -1,2 +1,2 @@
-resolver: lts-14.1
+resolver: lts-24.14
 packages: [.]
