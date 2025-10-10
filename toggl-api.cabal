@@ -8,8 +8,8 @@ bug-reports:        https://github.com/neilmayhew/toggl-api/issues
 license:            BSD3
 license-file:       LICENSE
 author:             Neil Mayhew
-maintainer:         neil@neil.mayhew.name
-copyright:          2019
+maintainer:         neil@mayhew.name
+copyright:          2019-2025
 category:           Network
 build-type:         Simple
 
