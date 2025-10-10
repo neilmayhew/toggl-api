@@ -2,4 +2,6 @@
 /.stack-work/
 /stack.yaml.lock
 /dist/
+/dist-newstyle/
 /result
+/cabal.project.local
